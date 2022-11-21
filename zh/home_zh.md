@@ -25,7 +25,7 @@
 # 总结
 [Focus](https://github.com/dinstone/focus) 框架在高效能方面做了很多的努力，坚持最小侵入性，坚持面向对象的SOLID原则，追求极简协议。希望对框架学习的同学有帮助！
 
-对[Focus](https://github.com/dinstone/focus) 框架有了初步的感受，你是否原因关注它，改进它、并持续应用它呢？是的话请给[Focus](https://github.com/dinstone/focus) 点赞吧！
+对[Focus](https://github.com/dinstone/focus) 框架有了初步的感受，你是否愿意关注它、改进它、并持续应用它呢？是的话请给[Focus](https://github.com/dinstone/focus) 点赞吧！
 
 # 目录
 * [快速开始](quick_start.md)
