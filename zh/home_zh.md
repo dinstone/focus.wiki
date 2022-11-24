@@ -28,8 +28,8 @@
 对[Focus](https://github.com/dinstone/focus) 框架有了初步的感受，你是否愿意关注它、改进它、并持续应用它呢？是的话请给[Focus](https://github.com/dinstone/focus) 点赞吧！
 
 # 目录
-* [快速开始](quick_start.md)
-* [架构设计](arch_design.md)
-* [使用场景](use_cases.md)
-* [能力扩展](ext_cases.md)
-* [性能测试](performance.md)
+* [快速开始](quick_start)
+* [架构设计](arch_design)
+* [使用场景](use_cases)
+* [能力扩展](ext_cases)
+* [性能测试](performance)
