@@ -2,7 +2,7 @@
 RPC 是远程过程调用（Remote Procedure Call）的缩写形式。远程指的是通过网络通信调用远程机器上的方法。而RPC框架的目的就是：让我们调用远程方法像调用本地方法一样。
 
 RPC的一般调用过程如下：
-![RPC 调用过程](imgs/focus_arch.png)
+![RPC 调用过程](imgs/rpc_arch.png)
 
 基于如上RPC调用原理，随着软件架构的演进，RPC框架也有了长足的发展，根据能力可以清晰的划分出3代：
 * 第一代：简单的RPC调用，满足基本的信息交换目的。代表框架有：xml-rpc、json-rpc、soap-rpc。
@@ -27,12 +27,12 @@ Focus脱胎与之前实现的第一代RPC框架：Json-RPC、Notify和第二代R
 > ”书读百遍，不如手过一遍“，相信你动手实现一遍后，会对RPC框架、网络编程、架构设计理解的更深刻。
 
 ## 架构设计
-*调用过程*
+### 调用过程
 ![Focus 调用过程](imgs/focus_arch.png)
 
 从上图Focus RPC的调用过程我们能够感受到，Focus的架构划分了5层：API层、代理层、调用层、协议层、传输层。其中API层是开放层，暴露给使用者，其它四层为内部分层，不对外开放，但对扩展者开放，扩展者可通过服务接口机制扩展框架能力。
 
-*分层模型*
+### 分层模型
 ![Focus 分层模型](imgs/focus_layer.png)
 - API层: 负责服务消费、服务提供的Client和Server端API，接受Options设置内部组件并管理整个框架的资源。
 - 代理层：构建引用、实现注册机制，收集服务、方法配置用于服务调用。
@@ -40,7 +40,7 @@ Focus脱胎与之前实现的第一代RPC框架：Json-RPC、Notify和第二代R
 - 协议层：抽象RPC协议对象，考虑协议序列化和压缩方式。
 - 传输层：将抽象的RPC协议对象编解码成传输字节，交由相应的传输对象做信息交换。
 
-*工程模型*
+### 工程模型
 ![Focus 分层模型](imgs/focus_project.png)
 > 模块划分为2大类：client端、server端。根据分层和功能特性划分有，client-core、client-photon、client-starter、server-core、server-photon、server-starter。最小化核心包及依赖，功能组件模块化、可插拔，按需加载。
 >
