@@ -12,17 +12,17 @@
 <dependency>
   <groupId>com.dinstone.focus</groupId>
   <artifactId>focus-server</artifactId>
-  <version>0.9.7</version>
+  <version>1.0.0</version>
 </dependency>
 <dependency>
   <groupId>com.dinstone.focus</groupId>
   <artifactId>focus-client</artifactId>
-  <version>0.9.7</version>
+  <version>1.0.0</version>
 </dependency>
 <dependency>
   <groupId>com.dinstone.focus</groupId>
   <artifactId>focus-serialize-json</artifactId>
-  <version>0.9.7</version>
+  <version>1.0.0</version>
 </dependency>
 ```
 
